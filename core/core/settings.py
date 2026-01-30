@@ -136,5 +136,5 @@ REST_FRAMEWORK = {
     ),
 }
 
-RAZORPAY_KEY_ID = "rzp_test_SA6WUlqQ0iY4Sf"
-RAZORPAY_KEY_SECRET = "027iajfbmssqyG1QzxBh3HDg"
+RAZORPAY_KEY_ID = "Your Razorpay Key"
+RAZORPAY_KEY_SECRET = "Your key secret"
